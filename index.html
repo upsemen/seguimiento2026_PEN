@@ -30,7 +30,7 @@
   
   
 
-<link rel="next" href="resumen-ejecutivo.html"/>
+<link rel="next" href="introduccion.html"/>
 <script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
 <link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
@@ -77,8 +77,7 @@
 <li class="logo-pen"><a href="./"><img src="grafica/logo_seguimiento.svg" alt="Seguimiento PEN 2026"></a></li>
 
 <li class="divider"></li>
-<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Portada</a></li>
-<li class="chapter" data-level="" data-path="resumen-ejecutivo.html"><a href="resumen-ejecutivo.html"><i class="fa fa-check"></i>RESUMEN EJECUTIVO</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>RESUMEN EJECUTIVO</a></li>
 <li class="chapter" data-level="1" data-path="introduccion.html"><a href="introduccion.html"><i class="fa fa-check"></i><b>1</b> INTRODUCCIÓN</a></li>
 <li class="chapter" data-level="2" data-path="las-metas-de-la-politica.html"><a href="las-metas-de-la-politica.html"><i class="fa fa-check"></i><b>2</b> LAS METAS DE LA POLÍTICA</a></li>
 <li class="chapter" data-level="3" data-path="procedimiento-para-el-seguimiento-de-la.html"><a href="procedimiento-para-el-seguimiento-de-la.html"><i class="fa fa-check"></i><b>3</b> PROCEDIMIENTO PARA EL SEGUIMIENTO DE LA PEN</a>
@@ -91,6 +90,7 @@
 <ul>
 <li class="chapter" data-level="3.5.1" data-path="evaluacion-del-nivel-de-cumplimiento.html"><a href="evaluacion-del-nivel-de-cumplimiento.html#c%C3%A1lculo-an%C3%A1lisis-y-proyecci%C3%B3n-de-indicadores"><i class="fa fa-check"></i><b>3.5.1</b> Cálculo, análisis y proyección de indicadores</a></li>
 <li class="chapter" data-level="3.5.2" data-path="evaluacion-del-nivel-de-cumplimiento.html"><a href="evaluacion-del-nivel-de-cumplimiento.html#an%C3%A1lisis-de-instrumentos-de-pol%C3%ADtica-p%C3%BAblica"><i class="fa fa-check"></i><b>3.5.2</b> Análisis de instrumentos de política pública</a></li>
+<li class="chapter" data-level="3.5.3" data-path="evaluacion-del-nivel-de-cumplimiento.html"><a href="evaluacion-del-nivel-de-cumplimiento.html#evaluaci%C3%B3n-de-cumplimiento"><i class="fa fa-check"></i><b>3.5.3</b> Evaluación de cumplimiento</a></li>
 </ul></li>
 </ul></li>
 <li class="chapter" data-level="4" data-path="resultado-por-proposito-y-pilar.html"><a href="resultado-por-proposito-y-pilar.html"><i class="fa fa-check"></i><b>4</b> RESULTADO POR PROPÓSITO Y PILAR</a>
@@ -244,27 +244,54 @@
 <div id="header">
 <h1 class="title">Informe de Seguimiento de la Política Energética Nacional 2026</h1>
 <p class="author"><em>Unidad de Política y Seguimiento Estratégico, División de Planificación Estratégica y Desarrollo Sostenible, Ministerio de Energía</em></p>
-<p class="date"><em>24-11-2026</em></p>
+<p class="date"><em>02-12-2026</em></p>
 </div>
-<div id="portada" class="section level1 unnumbered hasAnchor">
-<h1>Portada<a href="index.html#portada" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<div id="resumen-ejecutivo" class="section level1 unnumbered hasAnchor">
+<h1>RESUMEN EJECUTIVO<a href="index.html#resumen-ejecutivo" class="anchor-section" aria-label="Anchor link to header"></a></h1>
 <!-- (17-11) Desde aquí lo escribe 00_Word_a_bookdown.R (paso 4): editar solo el YAML y la portada HTML -->
 <!-- INICIO PORTADA HTML -->
-<div class="portada-html">
+<!-- (02-12) Página de inicio: título del informe arriba, resumen ejecutivo y la portada a la derecha -->
+<style>
+.portada-html.portada-inicio { float: right; width: 38%; max-width: 330px; margin: 0.4em 0 1.2em 1.8em;
+  padding: 0; border: none; background: none; }
+.book .book-body .page-wrapper .page-inner section.normal .portada-html.portada-inicio .portada-img,
+.portada-html.portada-inicio .portada-img { width: 100%; max-width: none; margin: 0; }
+#resumen-ejecutivo::after { content: ""; display: block; clear: both; }
+#header .date { display: none; }
+@media (max-width: 700px) { .portada-html.portada-inicio { float: none; width: 70%; margin: 0 auto 1.2em; } }
+</style>
+<div class="portada-html portada-inicio">
   <img class="portada-img" src="grafica/portada_html.jpg" alt="Informe de Seguimiento de la Política Energética Nacional 2026, Ministerio de Energía">
 </div>
 <!-- FIN PORTADA HTML -->
+<p>La transición energética de Chile avanza, pero de forma desigual. Si no se corrige el rumbo, parte importante de lo comprometido en la Política Energética Nacional (PEN) corre riesgo y podría no cumplirse.</p>
+<p>El sector eléctrico es el gran avance en cuanto a reducción de emisiones e incorporación de alternativas limpias. Las energías renovables tienen una alta participación y creciendo en su participación en generación, con peaks por sobre el 80%. Fuera del sector eléctrico, el panorama es distinto. En el sector transporte e industria, las tecnologías y los combustibles limpios aún no parecen ser competitivos en costos. Eso se refleja, por ejemplo, en la baja presencia de vehículos cero emisiones y en el aumento de las emisiones de gases de efecto invernadero en estos sectores. Además, todavía se sabe poco sobre cuánto han avanzado la eficiencia energética y energías limpias en los procesos industriales.</p>
+<p>En calidad de vida, casi todos los hogares tienen acceso a la electricidad, pero persisten brechas en el acceso permanente. Los contaminantes locales que afectan la salud de las personas y los ecosistemas, como el material particulado fino o el dióxido de azufre, se han reducido fuertemente en la generación eléctrica. No ha ocurrido lo mismo en el sector transporte ni en el sector residencial –por el uso de leña para calefacción–, donde las emisiones se mantienen y, en algunos casos, aumentan. Aquí también surge la pregunta de si el costo y la madurez de las tecnologías están a la altura de lo que exige la transición.</p>
+<p>Sobre este último punto, resalta que el costo y la competitividad del sistema energético tiene poco espacio en la PEN vigente. De las 66 metas, solo una aborda la asequibilidad para los hogares, y aún cerca del 20% de los hogares urbanos tiene un gasto en energía que supera el umbral definido como asequible. No hay metas sobre los costos del sistema eléctrico, de los combustibles ni de la energía para las empresas.</p>
+<p>En seguridad, el retiro de las centrales a carbón abre preguntas sobre la fortaleza de la red, pero es solo una parte de un tema mayor. El tiempo de interrupción del servicio eléctrico, medido con el indicador SAIDI, no muestra una tendencia a la baja. Mejorarlo requerirá invertir en nueva infraestructura, con costos que podrían afectar a los hogares y a la economía.</p>
+<p>En lo social, hay más participación ciudadana y planificación en los territorios, pero los beneficios concretos para las comunidades aún son poco visibles. En equidad de género, hay más mujeres en cargos directivos, pero la brecha de sueldos no se ha reducido. Y si bien Chile exporta energía, la apuesta por una nueva identidad productiva muestra claroscuros: el hidrógeno verde sigue siendo una oportunidad, pero todo indica que tomará más tiempo del que pensábamos.</p>
+<p>Estos hallazgos y reflexiones son el resultado de más de cuatro años de trabajo para construir una forma rigurosa y objetiva de hacer seguimiento a la PEN, una política con 66 metas diversas y ambiciosas, pero muchas difíciles de medir. El objetivo principal de este informe es entregar un panorama integral de cómo vamos en las metas que nos propusimos. Pero el seguimiento también ha sido un espacio para plantear preguntas sobre los límites de la transición, sus posibilidades de concretarse y la forma en que hacemos política pública.</p>
+<p>Esas preguntas toman especial relevancia ante la actualización de la PEN, prevista para 2027–2028. Es una oportunidad para enfocarse en menos metas que se puedan medir, dar más importancia al costo de la energía y a la seguridad del suministro, y conversar abiertamente sobre los costos y dilemas que trae la transición.</p>
+
 </div>
 <!-- (24-11) Flechas ‹ › por tramo: cada sección, subsección y subsubsección (h1 a h3)
      se muestra sola; la flecha avanza o retrocede al tramo vecino y, en el primero o
      el último, pasa a la página anterior o siguiente. Lo agrega _output.yml
-     (includes: after_body). Solo afecta al libro HTML. -->
+     (includes: after_body). Solo afecta al libro HTML.
+     (02-12) El bloque de título de la página de inicio (#header: título y autores del
+     YAML) no cuenta como tramo: queda siempre visible sobre el resumen ejecutivo. -->
 <style>.pag-oculto { display: none !important; }
+.pag-flecha { position: fixed; top: 50%; transform: translateY(-50%); z-index: 1000; font-size: 54px;
+  line-height: 1; padding: 10px 14px; color: #25306B; opacity: 0.55; text-decoration: none !important; }
+.pag-flecha:hover { color: #0070C0; opacity: 1; }
+.pag-flecha-prev { left: 4px; } .pag-flecha-next { right: 4px; }
+@media print { .pag-flecha, .pag-contador { display: none !important; } .pag-oculto { display: block !important; } }
 .pag-contador { text-align: center; color: #8a8a8a; font-size: 0.8em; margin: 2em 0 0; }</style>
 <script>
 (function () {
   function iniciar() {
-    var raiz = document.querySelector('.page-inner section.normal');
+    var raiz = document.querySelector('.page-inner section.normal') ||
+               document.querySelector('.toc-content') || document.querySelector('.main-container');
     if (!raiz) return;
     var segs = [], actual = null, notas = null;
     function esSeccion(e) {
@@ -274,6 +301,7 @@
     function recorrer(nodo) {
       Array.prototype.slice.call(nodo.children).forEach(function (e) {
         if (e.classList.contains('footnotes')) { notas = e; return; }
+        if (e.id === 'header') return;   // (02-12) bloque de título de bookdown: siempre visible
         if (esSeccion(e)) { recorrer(e); return; }
         if (/^H[1-3]$/.test(e.tagName)) { actual = { h: e, els: [] }; segs.push(actual); }
         else if (!actual) { actual = { h: null, els: [] }; segs.push(actual); }
@@ -293,6 +321,19 @@
     if (segs.length < 2) return;
     segs.forEach(function (s, k) { s.els.forEach(function (e) { e.__seg = k; }); });
 
+    // (24-11) informe en un solo archivo: no trae flechas de gitbook; se crean
+    var propias = !document.querySelector('.navigation-prev, .navigation-next');
+    var fPrev = null, fNext = null;
+    if (propias) {
+      ['prev', 'next'].forEach(function (lado) {
+        var a = document.createElement('a');
+        a.href = '#'; a.className = 'navigation navigation-' + lado + ' pag-flecha pag-flecha-' + lado;
+        a.setAttribute('aria-label', lado === 'prev' ? 'Anterior' : 'Siguiente');
+        a.textContent = lado === 'prev' ? '‹' : '›';
+        document.body.appendChild(a);
+        if (lado === 'prev') fPrev = a; else fNext = a;
+      });
+    }
     var contador = document.createElement('p');
     contador.className = 'pag-contador';
     raiz.appendChild(contador);
@@ -329,6 +370,8 @@
         notas.classList.toggle('pag-oculto', !hay);
       }
       contador.textContent = (cur + 1) + ' / ' + segs.length;
+      if (fPrev) fPrev.classList.toggle('pag-oculto', cur === 0);
+      if (fNext) fNext.classList.toggle('pag-oculto', cur === segs.length - 1);
       if (arriba) {
         var c = document.querySelector('.book-body .body-inner');
         if (c) c.scrollTop = 0;
@@ -350,7 +393,7 @@
     document.addEventListener('click', function (ev) {
       var a = ev.target.closest && ev.target.closest('.navigation-prev, .navigation-next');
       if (!a) return;
-      if (paso(a.classList.contains('navigation-next') ? 1 : -1)) { ev.preventDefault(); ev.stopPropagation(); }
+      if (paso(a.classList.contains('navigation-next') ? 1 : -1) || propias) { ev.preventDefault(); ev.stopPropagation(); }
     }, true);
     window.addEventListener('keydown', function (ev) {
       if (ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
@@ -358,6 +401,17 @@
       if (t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT') return;
       var d = ev.key === 'ArrowRight' ? 1 : ev.key === 'ArrowLeft' ? -1 : 0;
       if (d && paso(d)) { ev.preventDefault(); ev.stopPropagation(); }
+    }, true);
+    document.addEventListener('click', function (ev) {
+      var li = ev.target.closest && ev.target.closest('#TOC [data-unique]');
+      if (!li) return;
+      var m = document.querySelector('div[data-unique="' + li.getAttribute('data-unique').replace(/"/g, '\\"') + '"]');
+      var h = m && m.nextElementSibling;
+      while (h && !(h.__seg !== undefined) && h.querySelector) {
+        var hh = h.querySelector('h1, h2, h3'); if (hh && hh.__seg !== undefined) { h = hh; break; }
+        h = h.nextElementSibling;
+      }
+      if (h && h.__seg !== undefined && h.__seg !== cur) mostrar(h.__seg, false);
     }, true);
     // enlaces del índice lateral o internos a otro tramo de la misma página
     window.addEventListener('hashchange', function () {
@@ -385,7 +439,7 @@
         </div>
       </div>
 
-<a href="resumen-ejecutivo.html" class="navigation navigation-next navigation-unique" aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+<a href="introduccion.html" class="navigation navigation-next navigation-unique" aria-label="Next page"><i class="fa fa-angle-right"></i></a>
     </div>
   </div>
 <script src="libs/gitbook-2.6.7/js/app.min.js"></script>

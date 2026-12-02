@@ -8,6 +8,7 @@ seleccion-de-las-metas-prioritarias-para-el-seguim
 evaluacion-del-nivel-de-cumplimiento
 cálculo-análisis-y-proyección-de-indicadores
 análisis-de-instrumentos-de-política-pública
+evaluación-de-cumplimiento
 resultado-por-proposito-y-pilar
 protagonistas-de-la-ambicion-climatica
 energia-para-una-mejor-calidad-de-vida

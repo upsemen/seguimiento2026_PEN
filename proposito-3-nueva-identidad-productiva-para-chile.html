@@ -77,8 +77,7 @@
 <li class="logo-pen"><a href="./"><img src="grafica/logo_seguimiento.svg" alt="Seguimiento PEN 2026"></a></li>
 
 <li class="divider"></li>
-<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Portada</a></li>
-<li class="chapter" data-level="" data-path="resumen-ejecutivo.html"><a href="resumen-ejecutivo.html"><i class="fa fa-check"></i>RESUMEN EJECUTIVO</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>RESUMEN EJECUTIVO</a></li>
 <li class="chapter" data-level="1" data-path="introduccion.html"><a href="introduccion.html"><i class="fa fa-check"></i><b>1</b> INTRODUCCIÓN</a></li>
 <li class="chapter" data-level="2" data-path="las-metas-de-la-politica.html"><a href="las-metas-de-la-politica.html"><i class="fa fa-check"></i><b>2</b> LAS METAS DE LA POLÍTICA</a></li>
 <li class="chapter" data-level="3" data-path="procedimiento-para-el-seguimiento-de-la.html"><a href="procedimiento-para-el-seguimiento-de-la.html"><i class="fa fa-check"></i><b>3</b> PROCEDIMIENTO PARA EL SEGUIMIENTO DE LA PEN</a>
@@ -91,6 +90,7 @@
 <ul>
 <li class="chapter" data-level="3.5.1" data-path="evaluacion-del-nivel-de-cumplimiento.html"><a href="evaluacion-del-nivel-de-cumplimiento.html#c%C3%A1lculo-an%C3%A1lisis-y-proyecci%C3%B3n-de-indicadores"><i class="fa fa-check"></i><b>3.5.1</b> Cálculo, análisis y proyección de indicadores</a></li>
 <li class="chapter" data-level="3.5.2" data-path="evaluacion-del-nivel-de-cumplimiento.html"><a href="evaluacion-del-nivel-de-cumplimiento.html#an%C3%A1lisis-de-instrumentos-de-pol%C3%ADtica-p%C3%BAblica"><i class="fa fa-check"></i><b>3.5.2</b> Análisis de instrumentos de política pública</a></li>
+<li class="chapter" data-level="3.5.3" data-path="evaluacion-del-nivel-de-cumplimiento.html"><a href="evaluacion-del-nivel-de-cumplimiento.html#evaluaci%C3%B3n-de-cumplimiento"><i class="fa fa-check"></i><b>3.5.3</b> Evaluación de cumplimiento</a></li>
 </ul></li>
 </ul></li>
 <li class="chapter" data-level="4" data-path="resultado-por-proposito-y-pilar.html"><a href="resultado-por-proposito-y-pilar.html"><i class="fa fa-check"></i><b>4</b> RESULTADO POR PROPÓSITO Y PILAR</a>
@@ -354,7 +354,7 @@ Síntesis del seguimiento
 </tbody>
 </table>
 <p>Por lo tanto, el manejo de estas estadísticas implica un trabajo dedicado especial para lograr filtrar los datos de una forma adecuada. Así, se han realizado esfuerzos especiales para poder estimar el empleo general en el sector energético. Un caso es el reciente estudio laboral realizado para el Ministerio de Energía gracias al apoyo del BID: Estudio de Fuerza Laboral asociado a los procesos principales de la Cadena de Valor Productivo del Sector Energía<a href="#fn22" class="footnote-ref" id="fnref22"><sup>22</sup></a>.</p>
-<p><img src="media/image73.png" style="width:4.14913in;height:2.65435in" /></p>
+<p><img src="media/image73.png" style="width:4.15274in;height:2.65667in" /></p>
 <p><em>Fuente: Estudio de Fuerza Laboral asociado a los procesos principales de la Cadena de Valor Productivo del Sector Energía, página 32.</em></p>
 <p>De este modo, calcular la cantidad de empleos generados de proyectos sustentables es un reto aún mayor ya que requiere un nivel de desagregación adicional para poder discernir qué corresponde a un proyecto sustentable.</p>
 <p>Ante estas dificultades, se propone un enfoque basado en factores de empleabilidad (número de empleos generados por cada MW, MUSD, toneladas de producto, etc).</p>
@@ -3209,14 +3209,14 @@ Síntesis del seguimiento
 </ul>
 <p>Por lo anterior, el número de empresas consideradas para el cálculo de la intensidad energética se ve reducido debido a que se excluyen, en cada año, las empresas que no se cuenta con toda la información.</p>
 <p>El indicador calculado por año sería:</p>
-<table style="width:99%;">
+<table style="width:96%;">
 <colgroup>
-<col width="9%" />
-<col width="13%" />
-<col width="15%" />
-<col width="16%" />
-<col width="16%" />
+<col width="8%" />
+<col width="12%" />
 <col width="14%" />
+<col width="17%" />
+<col width="16%" />
+<col width="13%" />
 <col width="12%" />
 </colgroup>
 <thead>
@@ -3811,13 +3811,21 @@ La meta se considera cumplida para el período 2022-2025, ya que los cuatro Plan
 <!-- (24-11) Flechas ‹ › por tramo: cada sección, subsección y subsubsección (h1 a h3)
      se muestra sola; la flecha avanza o retrocede al tramo vecino y, en el primero o
      el último, pasa a la página anterior o siguiente. Lo agrega _output.yml
-     (includes: after_body). Solo afecta al libro HTML. -->
+     (includes: after_body). Solo afecta al libro HTML.
+     (02-12) El bloque de título de la página de inicio (#header: título y autores del
+     YAML) no cuenta como tramo: queda siempre visible sobre el resumen ejecutivo. -->
 <style>.pag-oculto { display: none !important; }
+.pag-flecha { position: fixed; top: 50%; transform: translateY(-50%); z-index: 1000; font-size: 54px;
+  line-height: 1; padding: 10px 14px; color: #25306B; opacity: 0.55; text-decoration: none !important; }
+.pag-flecha:hover { color: #0070C0; opacity: 1; }
+.pag-flecha-prev { left: 4px; } .pag-flecha-next { right: 4px; }
+@media print { .pag-flecha, .pag-contador { display: none !important; } .pag-oculto { display: block !important; } }
 .pag-contador { text-align: center; color: #8a8a8a; font-size: 0.8em; margin: 2em 0 0; }</style>
 <script>
 (function () {
   function iniciar() {
-    var raiz = document.querySelector('.page-inner section.normal');
+    var raiz = document.querySelector('.page-inner section.normal') ||
+               document.querySelector('.toc-content') || document.querySelector('.main-container');
     if (!raiz) return;
     var segs = [], actual = null, notas = null;
     function esSeccion(e) {
@@ -3827,6 +3835,7 @@ La meta se considera cumplida para el período 2022-2025, ya que los cuatro Plan
     function recorrer(nodo) {
       Array.prototype.slice.call(nodo.children).forEach(function (e) {
         if (e.classList.contains('footnotes')) { notas = e; return; }
+        if (e.id === 'header') return;   // (02-12) bloque de título de bookdown: siempre visible
         if (esSeccion(e)) { recorrer(e); return; }
         if (/^H[1-3]$/.test(e.tagName)) { actual = { h: e, els: [] }; segs.push(actual); }
         else if (!actual) { actual = { h: null, els: [] }; segs.push(actual); }
@@ -3846,6 +3855,19 @@ La meta se considera cumplida para el período 2022-2025, ya que los cuatro Plan
     if (segs.length < 2) return;
     segs.forEach(function (s, k) { s.els.forEach(function (e) { e.__seg = k; }); });
 
+    // (24-11) informe en un solo archivo: no trae flechas de gitbook; se crean
+    var propias = !document.querySelector('.navigation-prev, .navigation-next');
+    var fPrev = null, fNext = null;
+    if (propias) {
+      ['prev', 'next'].forEach(function (lado) {
+        var a = document.createElement('a');
+        a.href = '#'; a.className = 'navigation navigation-' + lado + ' pag-flecha pag-flecha-' + lado;
+        a.setAttribute('aria-label', lado === 'prev' ? 'Anterior' : 'Siguiente');
+        a.textContent = lado === 'prev' ? '‹' : '›';
+        document.body.appendChild(a);
+        if (lado === 'prev') fPrev = a; else fNext = a;
+      });
+    }
     var contador = document.createElement('p');
     contador.className = 'pag-contador';
     raiz.appendChild(contador);
@@ -3882,6 +3904,8 @@ La meta se considera cumplida para el período 2022-2025, ya que los cuatro Plan
         notas.classList.toggle('pag-oculto', !hay);
       }
       contador.textContent = (cur + 1) + ' / ' + segs.length;
+      if (fPrev) fPrev.classList.toggle('pag-oculto', cur === 0);
+      if (fNext) fNext.classList.toggle('pag-oculto', cur === segs.length - 1);
       if (arriba) {
         var c = document.querySelector('.book-body .body-inner');
         if (c) c.scrollTop = 0;
@@ -3903,7 +3927,7 @@ La meta se considera cumplida para el período 2022-2025, ya que los cuatro Plan
     document.addEventListener('click', function (ev) {
       var a = ev.target.closest && ev.target.closest('.navigation-prev, .navigation-next');
       if (!a) return;
-      if (paso(a.classList.contains('navigation-next') ? 1 : -1)) { ev.preventDefault(); ev.stopPropagation(); }
+      if (paso(a.classList.contains('navigation-next') ? 1 : -1) || propias) { ev.preventDefault(); ev.stopPropagation(); }
     }, true);
     window.addEventListener('keydown', function (ev) {
       if (ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
@@ -3911,6 +3935,17 @@ La meta se considera cumplida para el período 2022-2025, ya que los cuatro Plan
       if (t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT') return;
       var d = ev.key === 'ArrowRight' ? 1 : ev.key === 'ArrowLeft' ? -1 : 0;
       if (d && paso(d)) { ev.preventDefault(); ev.stopPropagation(); }
+    }, true);
+    document.addEventListener('click', function (ev) {
+      var li = ev.target.closest && ev.target.closest('#TOC [data-unique]');
+      if (!li) return;
+      var m = document.querySelector('div[data-unique="' + li.getAttribute('data-unique').replace(/"/g, '\\"') + '"]');
+      var h = m && m.nextElementSibling;
+      while (h && !(h.__seg !== undefined) && h.querySelector) {
+        var hh = h.querySelector('h1, h2, h3'); if (hh && hh.__seg !== undefined) { h = hh; break; }
+        h = h.nextElementSibling;
+      }
+      if (h && h.__seg !== undefined && h.__seg !== cur) mostrar(h.__seg, false);
     }, true);
     // enlaces del índice lateral o internos a otro tramo de la misma página
     window.addEventListener('hashchange', function () {
