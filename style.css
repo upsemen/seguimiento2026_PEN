@@ -1,0 +1,197 @@
+p.caption { color: #555; margin-top: 10px; }
+.book .book-body .page-wrapper .page-inner section.normal table { font-size: 0.9em; }
+.book .book-body .page-wrapper .page-inner section.normal table td { vertical-align: top; }
+.book .book-body .page-wrapper .page-inner section.normal img { max-width: 100%; height: auto; }
+.book .book-body .page-wrapper .page-inner section.normal table colgroup col { width: auto !important; }
+.book .book-body .page-wrapper .page-inner section.normal table blockquote { border: none; padding: 0; margin: 0; color: inherit; font-size: inherit; }
+.book .book-body .page-wrapper .page-inner section.normal table p { margin: 0.3em 0; }
+
+/* ------------------------------------------------------------------ */
+/* Gráfica oficial del Informe de Seguimiento PEN 2026 (09-11-2026)   */
+/* Colores del "Informe Seguimiento PEN 2026_VF_GráficaOficial.docx"  */
+/* azul banda 25306B, títulos 0070C0, leyendas 313E4E                 */
+/* ------------------------------------------------------------------ */
+h1, h2, h3, h4, h5, h6, .book .book-body .page-wrapper .page-inner section.normal h1,
+.book .book-body .page-wrapper .page-inner section.normal h2,
+.book .book-body .page-wrapper .page-inner section.normal h3,
+.book .book-body .page-wrapper .page-inner section.normal h4 { color: #0070C0; font-weight: normal; }
+.book .book-body .page-wrapper .page-inner section.normal h4 { font-weight: bold; }
+.book .book-body .page-wrapper .page-inner section.normal p { text-align: justify; }
+/* títulos de figuras y tablas (estilo Caption) */
+.leyenda { background: #313E4E; color: #FFFFFF; text-align: center; padding: 4px 8px; margin: 1em 0 0.4em; font-size: 0.9em; }
+.leyenda p, .book .book-body .page-wrapper .page-inner section.normal .leyenda p { margin: 0; text-align: center; color: #FFFFFF; }
+/* banda azul con el logo al pie de cada página (como el pie del Word) */
+.book .book-body .page-wrapper .page-inner::after, .main-container::after {
+  content: ""; display: block; height: 64px; margin-top: 40px;
+  background: #25306B url("grafica/logo_pie.svg") no-repeat 24px center / auto 38px; }
+/* barra superior e índice lateral */
+.book .book-header { background: #25306B; }
+.book .book-header .btn, .book .book-header h1, .book .book-header h1 a { color: #FFFFFF !important; }
+.book .book-summary ul.summary li a, .book .book-summary ul.summary li span { color: #25306B; }
+.book .book-summary ul.summary li.active > a { color: #0070C0; }
+.book .book-summary ul.summary li.logo-pen a { padding: 12px 15px; }
+.book .book-summary ul.summary li.logo-pen img { width: 100%; height: auto; }
+/* portada en la página de inicio */
+.portada-html { margin: 0 auto 1em; text-align: center; }
+.portada-html .bandera { display: block; width: 60%; height: 14px; object-fit: fill; margin: 0 0 28px auto; }
+.portada-html .logo { width: 80%; max-width: 520px; }
+.portada-html .anio { color: #25306B; font-weight: bold; font-size: 1.6em; margin: 0.8em 0 0; text-align: center !important; }
+.portada-html .anio span { font-weight: normal; }
+/* (10-11) tablas: marco gris 808080 en todas las tablas, línea simple */
+table, .book .book-body .page-wrapper .page-inner section.normal table {
+  border-collapse: collapse !important; border: 1px solid #808080 !important; }
+table td, table th,
+.book .book-body .page-wrapper .page-inner section.normal table td,
+.book .book-body .page-wrapper .page-inner section.normal table th {
+  border: 1px solid #808080 !important; }
+.book .book-body .page-wrapper .page-inner section.normal table tr { border-top: none !important; }
+table thead, table tbody { border: none !important; }
+/* (10-11) rótulos con color que ocupan varias filas (Tablas 1 y 2): centrados en
+   vertical, como en el PDF; texto de las celdas alineado a la izquierda */
+td[rowspan][class^="shd-"] { vertical-align: middle !important; }
+.book .book-body .page-wrapper .page-inner section.normal table p,
+table td p { text-align: left !important; }
+
+/* (13-11) fichas del anexo C (clase "ficha", paso 3.4c del script): todas con el
+   mismo ancho y las mismas columnas (41%, 32% y 23% del Word, llevadas al 100%) */
+table.ficha, .book .book-body .page-wrapper .page-inner section.normal table.ficha {
+  width: 100% !important; table-layout: fixed; }
+table.ficha > colgroup > col:nth-child(1),
+.book .book-body .page-wrapper .page-inner section.normal table.ficha > colgroup > col:nth-child(1) { width: 42.7% !important; }
+table.ficha > colgroup > col:nth-child(2),
+.book .book-body .page-wrapper .page-inner section.normal table.ficha > colgroup > col:nth-child(2) { width: 33.3% !important; }
+table.ficha > colgroup > col:nth-child(3),
+.book .book-body .page-wrapper .page-inner section.normal table.ficha > colgroup > col:nth-child(3) { width: 24% !important; }
+/* celdas de la ficha: el texto largo (URL) se corta solo si no cabe; una tabla interna
+   más ancha que la celda se desplaza dentro de ella en vez de salirse de la ficha */
+table.ficha > thead > tr > th, table.ficha > tbody > tr > td { overflow-wrap: break-word; overflow-x: auto; }
+table.ficha table td, table.ficha table th { overflow-wrap: normal; }
+table.ficha th, .book .book-body .page-wrapper .page-inner section.normal table.ficha th { text-align: left !important; }
+/* tablas de datos dentro de las fichas (M9, M28, M47...): letra algo menor para que
+   quepan en el ancho de la ficha */
+table.ficha table, .book .book-body .page-wrapper .page-inner section.normal table.ficha table { font-size: 0.85em; }
+table.ficha table td, table.ficha table th { padding: 4px 6px !important; }
+/* (13-11) notas al pie: letra más pequeña; el número va como superíndice (el
+   script lo agrega en cada nota) y no como lista numerada */
+.footnotes ol, .book .book-body .page-wrapper .page-inner section.normal .footnotes ol {
+  list-style: none; padding-left: 0; margin-left: 0; font-size: 0.8em; line-height: 1.4; }
+.footnotes li p, .book .book-body .page-wrapper .page-inner section.normal .footnotes li p {
+  margin: 0.2em 0; text-align: left; }
+.notas-tabla p, .book .book-body .page-wrapper .page-inner section.normal .notas-tabla p {
+  font-size: 0.8em; line-height: 1.4; margin: 0.2em 0; text-align: left; }
+
+/* (15-11) fichas del anexo C con diseño editorial (las arma colores.lua):
+   número de meta, ficha técnica de dos columnas, síntesis como texto, conclusión
+   con línea azul y cumplimiento al final */
+.ficha-numero { color: #8a8a8a; font-size: 0.72em; letter-spacing: 0.08em; margin: 2.2em 0 -0.6em; }
+.book .book-body .page-wrapper .page-inner section.normal h3 + table.ficha-tecnica,
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-tecnica { margin-top: 0.4em; }
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-tecnica,
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-cumplimiento {
+  width: 100% !important; border: none !important; border-top: 1px solid #25306B !important;
+  table-layout: fixed; font-size: 0.85em; }
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-cumplimiento { border-top: 1px solid #ddd !important;
+  border-bottom: 1px solid #ddd !important; margin-top: 1em; }
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-tecnica td,
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-cumplimiento td {
+  border: none !important; border-bottom: 1px solid #e3e3e3 !important; padding: 5px 6px !important; background: none !important; }
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-tecnica td:first-child,
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-cumplimiento td:first-child {
+  color: #8a8a8a; font-size: 0.9em; }
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-cumplimiento td:nth-child(2) { text-align: center; }
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-tecnica thead,
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-cumplimiento thead { display: none; }
+.ficha-seccion, .ficha-conclusion-titulo { color: #0070C0; font-weight: 500; margin: 1.2em 0 0.4em; }
+.ficha-conclusion { border-left: 2px solid #0070C0; padding: 0.1em 0 0.1em 0.9em; margin: 1em 0; }
+.ficha-conclusion .ficha-conclusion-titulo { margin-top: 0; }
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-tecnica col:nth-child(1) { width: 26% !important; }
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-tecnica col:nth-child(2) { width: 74% !important; }
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-cumplimiento col:nth-child(1) { width: 26% !important; }
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-cumplimiento col:nth-child(2) { width: 4% !important; }
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-cumplimiento col:nth-child(3) { width: 70% !important; }
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-tecnica tr,
+.book .book-body .page-wrapper .page-inner section.normal table.ficha-cumplimiento tr { background: none !important; }
+/* (17-11b) resumen ejecutivo con el fondo del Word (EDF1F6) */
+#resumen-ejecutivo { background: #EDF1F6; padding: 0.2em 1.5em 1em; }
+
+/* (24-11) título de cada ficha: "M3 – Nombre de la meta" en una línea, más grande */
+.book .book-body .page-wrapper .page-inner section.normal h3.ficha-titulo {
+  font-size: 1.5em; color: #25306B; margin: 2em 0 0.3em; padding-bottom: 0.3em;
+  border-bottom: 1px solid #25306B; line-height: 1.3; }
+.book .book-body .page-wrapper .page-inner section.normal h3.ficha-titulo .meta-id {
+  font-weight: 700; color: #0070C0; white-space: nowrap; }
+
+/* (24-11) flechas de página anterior y siguiente más visibles */
+.book .book-body .navigation { color: #25306B; opacity: 0.55; font-size: 44px; transition: opacity .2s; }
+.book .book-body .navigation:hover { color: #0070C0; opacity: 1; text-decoration: none; }
+
+/* (24-11) portada: primera página del libro HTML, completa y sin título visible */
+#portada > h1, h1#portada { display: none; }
+.portada-html .portada-img { display: block; width: 100%; max-width: 760px; height: auto; margin: 0 auto;
+  box-shadow: 0 2px 14px rgba(37, 48, 107, 0.25); }
+
+/* (24-11) índice lateral: más ancho y sin cortar los títulos largos (p. ej., las
+   fichas "M13 – Al menos 35% viviendas total con acondicionamiento..."), que pasan
+   a dos o más líneas en vez de terminar en "..." */
+@media (min-width: 600px) {
+  .book .book-summary { width: 360px; left: -360px; }
+  .book.with-summary .book-summary { left: 0; }
+  .book.with-summary .book-body { left: 360px; }
+}
+.book .book-summary ul.summary li a, .book .book-summary ul.summary li span {
+  white-space: normal; text-overflow: clip; line-height: 1.35; padding-top: 7px; padding-bottom: 7px; }
+.book .book-summary ul.summary li ul li ul li a { font-size: 0.92em; padding-top: 5px; padding-bottom: 5px; }
+
+/* (24-11) aire entre las tablas y el texto, y relleno dentro de las celdas
+   (p. ej., el recuadro "Criterios SMART" quedaba pegado al párrafo siguiente) */
+.book .book-body .page-wrapper .page-inner section.normal table:not(.ficha-tecnica):not(.ficha-cumplimiento) { margin: 1.2em 0 1.4em !important; }
+.book .book-body .page-wrapper .page-inner section.normal table td,
+.book .book-body .page-wrapper .page-inner section.normal table th { padding: 5px 9px !important; }
+/* la línea "Fuente: ..." queda junto a su tabla */
+.book .book-body .page-wrapper .page-inner section.normal table + p:has(> em:first-child) { margin-top: -0.9em; }
+/* (24-11) imágenes centradas y sin deformarse en pantallas angostas */
+.book .book-body .page-wrapper .page-inner section.normal p:has(> img:only-child) { text-align: center !important; }
+.book .book-body .page-wrapper .page-inner section.normal p > img {
+  display: inline-block; max-width: 100%; height: auto !important; margin: 0.6em auto; }
+
+/* (24-11) aire entre el texto y las figuras: antes del título de la figura (o tabla),
+   y después de la imagen o de su línea "Fuente: ..." */
+.book .book-body .page-wrapper .page-inner section.normal .leyenda { margin-top: 1.8em !important; }
+.book .book-body .page-wrapper .page-inner section.normal p:has(> img) { margin-top: 0.5em; margin-bottom: 1.6em; }
+.book .book-body .page-wrapper .page-inner section.normal p:has(> img) + p:has(> em:first-child) { margin-top: -1.1em; margin-bottom: 1.6em; }
+.book .book-body .page-wrapper .page-inner section.normal table + p:has(> em:first-child) { margin-bottom: 1.6em; }
+/* todas las imágenes centradas (también las que van con texto en el mismo párrafo) */
+.book .book-body .page-wrapper .page-inner section.normal p:has(> img) { text-align: center !important; }
+.book .book-body .page-wrapper .page-inner section.normal p > img { display: block; margin-left: auto; margin-right: auto; }
+/* (24-11) línea "Fuente: ..." centrada bajo su figura o tabla */
+.book .book-body .page-wrapper .page-inner section.normal p:has(> img) + p:has(> em:first-child),
+.book .book-body .page-wrapper .page-inner section.normal table + p:has(> em:first-child),
+.book .book-body .page-wrapper .page-inner section.normal p:has(> img) + p:has(> em:first-child) em,
+.book .book-body .page-wrapper .page-inner section.normal table + p:has(> em:first-child) em { text-align: center !important; }
+/* (24-11) figuras que pandoc arma con su título (div.float + figcaption, p. ej.,
+   Figuras 2, 4, 5 y 6): mismo formato que las demás, con el título en la barra
+   oscura sobre la imagen y la imagen centrada */
+.book .book-body .page-wrapper .page-inner section.normal .float {
+  display: flex; flex-direction: column; align-items: center; margin: 1.8em 0 1.6em; text-align: center; }
+.book .book-body .page-wrapper .page-inner section.normal .float .figcaption {
+  order: -1; align-self: stretch; background: #313E4E; color: #FFFFFF; text-align: center;
+  padding: 4px 8px; margin: 0 0 0.6em; font-size: 0.9em; }
+.book .book-body .page-wrapper .page-inner section.normal .float .figcaption br { display: none; }
+.book .book-body .page-wrapper .page-inner section.normal .float img { max-width: 100%; height: auto !important; }
+.book .book-body .page-wrapper .page-inner section.normal .float + p:has(> em:first-child) {
+  margin-top: -1.1em; margin-bottom: 1.6em; text-align: center !important; }
+.book .book-body .page-wrapper .page-inner section.normal .float + p:has(> em:first-child) em { text-align: center !important; }
+
+/* (24-11) recuadros de una celda que en el Word son "fila de encabezado" (p. ej.,
+   "Vínculo con la Ruta Energética 2026–2030", "Criterios SMART"): el navegador
+   ponía todo el texto en negrita y centrado. Como en el Word: título centrado,
+   texto y viñetas a la izquierda en letra normal (solo los rótulos en negrita) */
+.book .book-body .page-wrapper .page-inner section.normal table th:has(> ul),
+.book .book-body .page-wrapper .page-inner section.normal table th:has(> p + p) {
+  font-weight: 300 !important; text-align: left !important; padding: 8px 14px !important; }
+.book .book-body .page-wrapper .page-inner section.normal table th:has(> ul) > p:first-child,
+.book .book-body .page-wrapper .page-inner section.normal table th:has(> p + p) > p:first-child {
+  text-align: center !important; margin-bottom: 0.5em; }
+.book .book-body .page-wrapper .page-inner section.normal table th ul { padding-left: 1.4em; margin: 0.3em 0 0.5em; }
+.book .book-body .page-wrapper .page-inner section.normal table th li p { text-align: left !important; margin: 0.25em 0; }
+.book .book-body .page-wrapper .page-inner section.normal table th strong { font-weight: 700; }
