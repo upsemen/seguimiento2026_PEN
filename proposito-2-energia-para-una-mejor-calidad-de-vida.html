@@ -2462,7 +2462,8 @@ No es posible evaluar el avance de la meta, ya que aún no se cuenta con medicio
      el último, pasa a la página anterior o siguiente. Lo agrega _output.yml
      (includes: after_body). Solo afecta al libro HTML.
      (02-12) El bloque de título de la página de inicio (#header: título y autores del
-     YAML) no cuenta como tramo: queda siempre visible sobre el resumen ejecutivo. -->
+     YAML) no cuenta como tramo: queda siempre visible sobre el resumen ejecutivo.
+     (03-12) Cada nivel 2 se muestra junto con su primer nivel 3. -->
 <style>.pag-oculto { display: none !important; }
 .pag-flecha { position: fixed; top: 50%; transform: translateY(-50%); z-index: 1000; font-size: 54px;
   line-height: 1; padding: 10px 14px; color: #25306B; opacity: 0.55; text-decoration: none !important; }
@@ -2499,6 +2500,18 @@ No es posible evaluar el avance de la meta, ya que aún no se cuenta con medicio
         segs[i + 1].els = segs[i].els.concat(segs[i + 1].els);
         segs[i + 1].h = segs[i].h;
         segs.splice(i, 1);
+      }
+    }
+    // (03-12) un título de nivel 2 se muestra junto con su primer nivel 3 (p. ej.,
+    // 3.5 con 3.5.1); los niveles 3 siguientes (3.5.2, 3.5.3...) quedan en tramos propios
+    function ultimoNivel(s) {
+      for (var j = s.els.length - 1; j >= 0; j--) if (/^H[1-3]$/.test(s.els[j].tagName)) return s.els[j].tagName;
+      return '';
+    }
+    for (var i = segs.length - 2; i >= 0; i--) {
+      if (ultimoNivel(segs[i]) === 'H2' && segs[i + 1].h && segs[i + 1].h.tagName === 'H3') {
+        segs[i].els = segs[i].els.concat(segs[i + 1].els);
+        segs.splice(i + 1, 1);
       }
     }
     if (segs.length < 2) return;
